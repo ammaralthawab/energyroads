@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EnergyRoads | Piezoelectric Smart Infrastructure</title>
+  <meta name="description"
+    content="EnergyRoads harvests kinetic energy from traffic using piezoelectric rumble strips — powering sustainable urban infrastructure for Saudi Arabia's Vision 2030.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+
+<body>
+
+  <!-- ═══════════════ NAV ═══════════════ -->
+  <nav class="nav" id="nav">
+    <div class="container">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">⚡</span>
+        ENERGYROADS
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#info">Information</a></li>
+        <li><a href="#simulation">Simulator</a></li>
+        <li><a href="#results">Results</a></li>
+        <li><a href="#applications">Applications</a></li>
+        <li><a href="#future">Future</a></li>
+      </ul>
+      <button class="lang-toggle" id="langBtn">عربي</button>
+      <div class="nav-hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════ HERO ═══════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-animated">
+      <div class="highway">
+        <div class="lane-line"></div>
+        <div class="lane-line"></div>
+        <div class="lane-line"></div>
+        <div class="rumble-strip"></div>
+        <div class="rumble-strip r2"></div>
+        <div class="hero-car c1">🚗</div>
+        <div class="hero-car c2">🚙</div>
+        <div class="hero-car c3">🚕</div>
+        <div class="energy-particle"></div>
+        <div class="energy-particle p2"></div>
+        <div class="energy-particle p3"></div>
+        <div class="energy-particle p4"></div>
+        <div class="energy-particle p5"></div>
+      </div>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge"><span class="dot"></span> Science Fair 2026</div>
+      <h1>Transforming Vehicle Motion into <span class="gradient-text">Clean Electricity</span></h1>
+      <p>Piezoelectric Smart Roads Supporting Sustainable Infrastructure and Vision 2030</p>
+      <div class="hero-counter">
+        <span class="counter-value" id="heroCounter">0</span>
+        <span class="counter-label">kWh/day at<br>10,000 vehicles</span>
+      </div>
+      <a href="#simulation" class="hero-cta">
+        Launch Simulation
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M5 12h14M12 5l7 7-7 7" />
+        </svg>
+      </a>
+    </div>
+    <div class="hero-scroll">
+      <span>Explore</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ INFORMATION CENTER ═══════════════ -->
+  <section class="info section-pad" id="info">
+    <div class="container">
+      <h2 class="section-title reveal">Information Center</h2>
+      <p class="section-subtitle reveal">Comprehensive overview of the EnergyRoads system — from science to deployment.
+      </p>
+
+      <!-- Tab Navigation -->
+      <div class="info-tabs reveal" id="infoTabs">
+        <button class="tab-btn active" data-tab="summary">Overview</button>
+        <button class="tab-btn" data-tab="science">Science</button>
+        <button class="tab-btn" data-tab="materials">Materials</button>
+        <button class="tab-btn" data-tab="experiment">Experiment</button>
+        <button class="tab-btn" data-tab="methodology">Methodology</button>
+        <button class="tab-btn" data-tab="data">Data</button>
+      </div>
+
+      <!-- Tab Content -->
+      <div class="info-panel-wrap reveal">
+
+        <!-- OVERVIEW -->
+        <div class="info-panel active" id="tab-summary">
+          <div class="panel-grid">
+            <div class="panel-card highlight-card">
+              <div class="panel-icon">📋</div>
+              <h3>Executive Summary</h3>
+              <p>EnergyRoads captures kinetic energy produced by vehicles in high-speed transition and braking zones
+                using piezoelectric rumble strips. The system converts mechanical stress into electrical energy while
+                simultaneously collecting real-time traffic data.</p>
+            </div>
+            <div class="panel-card">
+              <div class="panel-icon">⚠️</div>
+              <h3>Problem Statement</h3>
+              <p>Saudi Arabia faces rising energy demand. Vehicles lose kinetic energy as heat and vibration during
+                deceleration. High-traffic braking zones generate continuous mechanical stress with no energy recovery —
+                an untapped renewable resource.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- SCIENCE -->
+        <div class="info-panel" id="tab-science">
+          <div class="panel-grid three-col">
+            <div class="panel-card">
+              <div class="panel-icon">🔋</div>
+              <h3>Kinetic Energy</h3>
+              <div class="formula-box">
+                <span class="formula">KE = ½mv²</span>
+                <span class="formula-label">Kinetic Energy Equation</span>
+              </div>
+              <p>Vehicles produce significant kinetic energy. Higher speed results in exponentially greater energy
+                potential due to the squared velocity term.</p>
+            </div>
+            <div class="panel-card">
+              <div class="panel-icon">💎</div>
+              <h3>Piezoelectric Science</h3>
+              <p>Piezoelectric materials such as <strong>PVDF</strong> (Polyvinylidene Fluoride) and
+                <strong>PZT</strong> (Lead Zirconate Titanate) generate electrical charge when subjected to mechanical
+                stress.
+              </p>
+              <div class="material-cards">
+                <div class="mat-card pvdf">
+                  <h4>PVDF</h4>
+                  <div class="mat-type">Polymer</div>
+                  <div class="mat-factor">×1.0</div>
+                </div>
+                <div class="mat-card pzt">
+                  <h4>PZT</h4>
+                  <div class="mat-type">Ceramic</div>
+                  <div class="mat-factor">×1.25</div>
+                </div>
+              </div>
+            </div>
+            <div class="panel-card">
+              <div class="panel-icon">⚙️</div>
+              <h3>System Concept</h3>
+              <p>Piezoelectric rumble strips installed in braking zones convert pressure into AC electricity. The energy
+                is rectified, stored in lithium-ion batteries, and distributed to nearby infrastructure.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- MATERIALS -->
+        <div class="info-panel" id="tab-materials">
+          <div class="panel-grid three-col">
+            <div class="panel-card">
+              <div class="panel-icon">🛣️</div>
+              <h3>Rumble Strips</h3>
+              <p>High-density rubber</p>
+              <div class="cost-tag">37.5 SAR / meter</div>
+            </div>
+            <div class="panel-card">
+              <div class="panel-icon">⚡</div>
+              <h3>Piezo Layers</h3>
+              <p>PVDF or PZT — 2 layers per strip</p>
+              <div class="cost-tag">56 SAR / strip</div>
+            </div>
+            <div class="panel-card">
+              <div class="panel-icon">🔩</div>
+              <h3>Metal Sheets</h3>
+              <p>Copper or Aluminum conduction</p>
+              <div class="cost-tag">25 SAR / sheet</div>
+            </div>
+            <div class="panel-card">
+              <div class="panel-icon">🔌</div>
+              <h3>Energy Storage</h3>
+              <p>Lithium-ion batteries with rectifier diodes for AC → DC conversion</p>
+            </div>
+            <div class="panel-card highlight-card span-2">
+              <div class="panel-icon">💰</div>
+              <h3>Total Estimated Installation</h3>
+              <div class="big-stat">34,825 <span class="stat-unit">SAR</span></div>
+              <p>Per 500-meter road section</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- EXPERIMENT -->
+        <div class="info-panel" id="tab-experiment">
+          <div class="panel-grid two-col">
+            <div class="panel-card">
+              <div class="panel-icon">🔬</div>
+              <h3>Independent Variable</h3>
+              <p>Placement of piezoelectric rumble strips in braking and transition zones.</p>
+            </div>
+            <div class="panel-card">
+              <div class="panel-icon">📊</div>
+              <h3>Dependent Variables</h3>
+              <ul class="panel-list">
+                <li>Energy generated (kWh)</li>
+                <li>Traffic data collected (speed, volume, frequency)</li>
+              </ul>
+            </div>
+            <div class="panel-card">
+              <div class="panel-icon">🎛️</div>
+              <h3>Control Variables</h3>
+              <ul class="panel-list">
+                <li>Consistent road conditions</li>
+                <li>Controlled traffic flow assumptions</li>
+              </ul>
+            </div>
+            <div class="panel-card">
+              <div class="panel-icon">🌦️</div>
+              <h3>Extraneous Variables</h3>
+              <ul class="panel-list">
+                <li>Weather conditions</li>
+                <li>Material wear over time</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- METHODOLOGY -->
+        <div class="info-panel" id="tab-methodology">
+          <div class="method-steps">
+            <div class="method-step">
+              <div class="method-num">01</div>
+              <div class="method-icon">🛣️</div>
+              <h4>Install Strips</h4>
+              <p>Install piezoelectric rumble strips in braking and high-traffic zones.</p>
+            </div>
+            <div class="method-connector">→</div>
+            <div class="method-step">
+              <div class="method-num">02</div>
+              <div class="method-icon">⚡</div>
+              <h4>Generate AC Voltage</h4>
+              <p>Mechanical stress from vehicles generates alternating current voltage.</p>
+            </div>
+            <div class="method-connector">→</div>
+            <div class="method-step">
+              <div class="method-num">03</div>
+              <div class="method-icon">🔄</div>
+              <h4>Rectify AC → DC</h4>
+              <p>Rectifier circuits convert alternating current to direct current.</p>
+            </div>
+            <div class="method-connector">→</div>
+            <div class="method-step">
+              <div class="method-num">04</div>
+              <div class="method-icon">📏</div>
+              <h4>Voltage Regulation</h4>
+              <p>Voltage regulators stabilize output for safe battery charging.</p>
+            </div>
+            <div class="method-connector">→</div>
+            <div class="method-step">
+              <div class="method-num">05</div>
+              <div class="method-icon">🔋</div>
+              <h4>Energy Storage</h4>
+              <p>Electricity stored in lithium-ion battery arrays.</p>
+            </div>
+            <div class="method-connector">→</div>
+            <div class="method-step">
+              <div class="method-num">06</div>
+              <div class="method-icon">📡</div>
+              <h4>Data Transmission</h4>
+              <p>Traffic data transmitted via GSM/WiFi to cloud servers.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- DATA COLLECTION -->
+        <div class="info-panel" id="tab-data">
+          <div class="panel-grid two-col">
+            <div class="panel-card highlight-card">
+              <div class="panel-icon">📡</div>
+              <h3>Sensor Measurements</h3>
+              <ul class="panel-list">
+                <li>Vehicle speed (km/h)</li>
+                <li>Vehicle count per interval</li>
+                <li>Frequency of passing vehicles</li>
+              </ul>
+            </div>
+            <div class="panel-card">
+              <div class="panel-icon">🖥️</div>
+              <h3>Processing Pipeline</h3>
+              <p>Data from embedded piezoelectric sensors is processed via a microcontroller and transmitted to a cloud
+                server for real-time monitoring and analysis.</p>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /info-panel-wrap -->
+    </div>
+  </section>
+
+  <!-- ═══════════════ RESULTS DASHBOARD ═══════════════ -->
+  <section class="results section-pad" id="results">
+    <div class="container">
+      <h2 class="section-title reveal">Results Dashboard</h2>
+      <p class="section-subtitle reveal">Projected energy output for a 500-meter piezoelectric corridor with 10,000
+        vehicles per day.</p>
+
+      <div class="results-grid reveal">
+        <div class="result-card">
+          <div class="result-icon">⚡</div>
+          <div class="result-value"><span class="count-up" data-target="30">0</span></div>
+          <div class="result-label">kWh / Day</div>
+        </div>
+        <div class="result-card">
+          <div class="result-icon">📅</div>
+          <div class="result-value"><span class="count-up" data-target="10950" data-separator="true">0</span></div>
+          <div class="result-label">kWh / Year</div>
+        </div>
+        <div class="result-card">
+          <div class="result-icon">🌿</div>
+          <div class="result-value"><span class="count-up" data-target="5000" data-separator="true">0</span></div>
+          <div class="result-label">kg CO₂ Offset / Year</div>
+        </div>
+        <div class="result-card">
+          <div class="result-icon">💰</div>
+          <div class="result-value"><span class="count-up" data-target="34825" data-separator="true">0</span> <span
+              class="result-unit">SAR</span></div>
+          <div class="result-label">Installation Cost / 500m</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ INTERACTIVE SIMULATION ═══════════════ -->
+  <section class="simulation section-pad" id="simulation">
+    <div class="container">
+      <h2 class="section-title reveal">Live Energy Simulator</h2>
+      <p class="section-subtitle reveal">Adjust traffic volume and speed to simulate real-time energy generation across
+        a 500-meter piezoelectric corridor.</p>
+
+      <div class="sim-container reveal">
+
+        <!-- Controls -->
+        <div class="sim-controls">
+          <div class="sim-group">
+            <label>
+              <span id="vehicleLabel">Vehicles Per Day</span>
+              <span class="slider-value" id="vehicleVal">10,000</span>
+            </label>
+            <input type="range" id="vehicleSlider" min="0" max="50000" value="10000" step="100">
+          </div>
+
+          <div class="sim-group">
+            <label>
+              <span id="speedLabel">Average Speed (km/h)</span>
+              <span class="slider-value" id="speedVal">80</span>
+            </label>
+            <input type="range" id="speedSlider" min="20" max="140" value="80" step="1">
+          </div>
+
+          <div class="sim-group">
+            <label><span id="materialLabel">Piezo Material</span></label>
+            <select class="sim-select" id="materialSelect">
+              <option value="1.0">PVDF (Polymer) — ×1.0</option>
+              <option value="1.25">PZT (Ceramic) — ×1.25</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Outputs -->
+        <div class="sim-outputs">
+          <div class="sim-output-card">
+            <div class="output-icon">⚡</div>
+            <div class="output-value" id="simDaily">30.0</div>
+            <div class="output-label">kWh / Day</div>
+          </div>
+          <div class="sim-output-card">
+            <div class="output-icon">📅</div>
+            <div class="output-value" id="simAnnual">10,950</div>
+            <div class="output-label">kWh / Year</div>
+          </div>
+          <div class="sim-output-card">
+            <div class="output-icon">🌿</div>
+            <div class="output-value" id="simCarbon">4,993</div>
+            <div class="output-label">kg CO₂ / Year</div>
+          </div>
+          <div class="sim-output-card">
+            <div class="output-icon">💡</div>
+            <div class="output-value" id="simLights">75</div>
+            <div class="output-label">Streetlights Powered</div>
+          </div>
+        </div>
+
+        <!-- Road Animation -->
+        <div class="sim-road" id="simRoad">
+          <div class="road-surface">
+            <div class="road-marking"></div>
+            <div class="road-marking m2"></div>
+            <div class="road-marking m3"></div>
+          </div>
+          <div class="road-strips">
+            <div class="strip-glow" id="stripGlow"></div>
+          </div>
+          <div class="car-container" id="carContainer"></div>
+          <div class="road-energy-label" id="roadLabel">30.0 kWh/day</div>
+        </div>
+
+        <!-- Live Chart -->
+        <div class="sim-chart-wrap">
+          <h4 class="chart-title">Energy vs. Vehicle Count</h4>
+          <canvas id="simChart" width="600" height="250"></canvas>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ APPLICATIONS ═══════════════ -->
+  <section class="applications section-pad" id="applications">
+    <div class="container">
+      <h2 class="section-title reveal">Real-World Applications</h2>
+      <p class="section-subtitle reveal">From streetlights to smart city analytics — the potential of road-harvested
+        energy.</p>
+
+      <div class="apps-grid reveal">
+        <div class="app-card">
+          <div class="app-icon">💡</div>
+          <h3>Powering Streetlights</h3>
+          <p>Generate clean electricity to power LED streetlights along highways and urban corridors.</p>
+        </div>
+        <div class="app-card">
+          <div class="app-icon">🚦</div>
+          <h3>Traffic Signals</h3>
+          <p>Supply renewable energy to traffic signals, reducing grid dependency at intersections.</p>
+        </div>
+        <div class="app-card">
+          <div class="app-icon">🏙️</div>
+          <h3>Smart City Infrastructure</h3>
+          <p>Integrate into smart city networks for connected, data-driven urban management.</p>
+        </div>
+        <div class="app-card">
+          <div class="app-icon">📊</div>
+          <h3>Traffic Monitoring</h3>
+          <p>Real-time traffic analytics — volume, speed, and congestion data transmitted to cloud systems.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ ENVIRONMENT ═══════════════ -->
+  <section class="environment section-pad" id="environment">
+    <div class="container">
+      <h2 class="section-title reveal">Environmental Impact</h2>
+      <p class="section-subtitle reveal">Zero-emission energy harvesting aligned with Saudi Arabia's Vision 2030.</p>
+
+      <div class="env-grid reveal">
+        <div class="env-card">
+          <div class="env-icon">🌿</div>
+          <h3>Carbon Reduction</h3>
+          <div class="env-stat">5,000 kg CO₂ / year</div>
+          <p>Displaced annually per 500-meter section of piezoelectric road.</p>
+        </div>
+        <div class="env-card">
+          <div class="env-icon">♻️</div>
+          <h3>Zero Emissions</h3>
+          <div class="env-stat">100% Clean</div>
+          <p>Energy harvested from vehicle motion with zero combustion or emissions.</p>
+        </div>
+        <div class="env-card">
+          <div class="env-icon">🇸🇦</div>
+          <h3>Vision 2030</h3>
+          <div class="env-stat">Aligned</div>
+          <p>Supports the National Renewable Energy Program and sustainable infrastructure goals.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ VISION 2030 PROGRESS ═══════════════ -->
+  <section class="vision section-pad" id="vision">
+    <div class="container">
+      <h2 class="section-title reveal" id="visionTitle">Vision 2030 Alignment</h2>
+      <p class="section-subtitle reveal" id="visionSub">Track how EnergyRoads contributes to Saudi Arabia's National
+        Renewable Energy Program targets.</p>
+
+      <div class="vision-dashboard reveal">
+
+        <!-- Current output display -->
+        <div class="vision-current">
+          <div class="vision-stat-row">
+            <div class="vision-stat-block">
+              <span class="vision-stat-icon">⚡</span>
+              <span class="vision-stat-value" id="visionDaily">30.0</span>
+              <span class="vision-stat-unit" id="visionDailyUnit">kWh / Day</span>
+            </div>
+            <div class="vision-stat-block">
+              <span class="vision-stat-icon">📅</span>
+              <span class="vision-stat-value" id="visionAnnual">10,950</span>
+              <span class="vision-stat-unit" id="visionAnnualUnit">kWh / Year</span>
+            </div>
+            <div class="vision-stat-block">
+              <span class="vision-stat-icon">🎯</span>
+              <span class="vision-stat-value" id="visionPercent">22%</span>
+              <span class="vision-stat-unit" id="visionPercentUnit">of Corridor Target</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Progress bar -->
+        <div class="vision-bar-section">
+          <div class="vision-bar-label">
+            <span id="visionBarStart">0 kWh</span>
+            <span id="visionBarTarget">🇸🇦 Target: 50,000 kWh/year per corridor</span>
+          </div>
+          <div class="vision-bar-track">
+            <div class="vision-bar-fill" id="visionBarFill" style="width: 22%">
+              <div class="vision-bar-glow"></div>
+            </div>
+            <!-- Milestones -->
+            <div class="vision-milestone" style="left: 20%" data-reached="true">
+              <div class="milestone-dot"></div>
+              <div class="milestone-label" id="ms1Label">Smart Streetlighting</div>
+              <div class="milestone-value">10,000 kWh</div>
+            </div>
+            <div class="vision-milestone" style="left: 45%">
+              <div class="milestone-dot"></div>
+              <div class="milestone-label" id="ms2Label">Traffic Network</div>
+              <div class="milestone-value">22,500 kWh</div>
+            </div>
+            <div class="vision-milestone" style="left: 70%">
+              <div class="milestone-dot"></div>
+              <div class="milestone-label" id="ms3Label">District Power</div>
+              <div class="milestone-value">35,000 kWh</div>
+            </div>
+            <div class="vision-milestone" style="left: 100%">
+              <div class="milestone-dot"></div>
+              <div class="milestone-label" id="ms4Label">Full Corridor</div>
+              <div class="milestone-value">50,000 kWh</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Alignment pillars -->
+        <div class="vision-pillars">
+          <div class="vision-pillar" id="pillar1">
+            <div class="pillar-icon">🌱</div>
+            <h4 id="pillar1Title">Sustainability</h4>
+            <p id="pillar1P">Zero-emission energy from existing road infrastructure.</p>
+            <div class="pillar-badge active" id="pillar1Badge">Aligned ✓</div>
+          </div>
+          <div class="vision-pillar" id="pillar2">
+            <div class="pillar-icon">💼</div>
+            <h4 id="pillar2Title">Economic Diversification</h4>
+            <p id="pillar2P">Reducing fossil fuel dependency with renewable innovation.</p>
+            <div class="pillar-badge active" id="pillar2Badge">Aligned ✓</div>
+          </div>
+          <div class="vision-pillar" id="pillar3">
+            <div class="pillar-icon">🏗️</div>
+            <h4 id="pillar3Title">Smart Infrastructure</h4>
+            <p id="pillar3P">IoT-connected roads with real-time traffic analytics.</p>
+            <div class="pillar-badge active" id="pillar3Badge">Aligned ✓</div>
+          </div>
+          <div class="vision-pillar" id="pillar4">
+            <div class="pillar-icon">🔬</div>
+            <h4 id="pillar4Title">Innovation & R&D</h4>
+            <p id="pillar4P">Advancing piezoelectric research for commercial deployment.</p>
+            <div class="pillar-badge active" id="pillar4Badge">Aligned ✓</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FUTURE ═══════════════ -->
+  <section class="future section-pad" id="future">
+    <div class="container">
+      <h2 class="section-title reveal">Future Development</h2>
+      <p class="section-subtitle reveal">A phased roadmap from pilot to nationwide deployment.</p>
+
+      <div class="timeline reveal">
+        <div class="timeline-item">
+          <div class="phase-num">PHASE 1</div>
+          <h3>Corridor Expansion</h3>
+          <p>Pilot expansion to additional high-traffic corridors and braking zones.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="phase-num">PHASE 2</div>
+          <h3>Hybrid Integration</h3>
+          <p>Integration with solar canopies and wind energy systems for combined power output.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="phase-num">PHASE 3</div>
+          <h3>AI Optimization</h3>
+          <p>Machine learning traffic prediction models to optimize energy harvesting schedules.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="phase-num">PHASE 4</div>
+          <h3>Nationwide Deployment</h3>
+          <p>Large-scale deployment targeting MWh-level output across Saudi highway infrastructure.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ REFERENCES ═══════════════ -->
+  <section class="references section-pad" id="references">
+    <div class="container">
+      <h2 class="section-title reveal">References</h2>
+      <div class="references-list reveal">
+        <div class="ref-item">
+          <div class="ref-header">
+            <h4>Zhao, H., et al. (2010)</h4><span class="ref-toggle">+</span>
+          </div>
+          <div class="ref-body">
+            <p>Zhao, H., Yu, J., & Ling, J. (2010). Finite element analysis of cymbal piezoelectric transducers for
+              harvesting energy from pavement. <em>Journal of the Ceramic Society of Japan</em>, 118(1382), 909–915.</p>
+          </div>
+        </div>
+        <div class="ref-item">
+          <div class="ref-header">
+            <h4>Xiong, H. & Wang, L. (2016)</h4><span class="ref-toggle">+</span>
+          </div>
+          <div class="ref-body">
+            <p>Xiong, H., & Wang, L. (2016). Piezoelectric energy harvester for public roadway. <em>Journal of Applied
+                Mechanical Engineering</em>, 5(4).</p>
+          </div>
+        </div>
+        <div class="ref-item">
+          <div class="ref-header">
+            <h4>Roshani, H., et al. (2016)</h4><span class="ref-toggle">+</span>
+          </div>
+          <div class="ref-body">
+            <p>Roshani, H., Jagtap, P., Dessouky, S., Montoya, A., & Papagiannakis, A. (2016). Theoretical and
+              experimental evaluation of two roadway piezoelectric-based energy harvesting prototypes. <em>Journal of
+                Materials in Civil Engineering</em>, 30(2).</p>
+          </div>
+        </div>
+        <div class="ref-item">
+          <div class="ref-header">
+            <h4>Guo, L. & Lu, Q. (2017)</h4><span class="ref-toggle">+</span>
+          </div>
+          <div class="ref-body">
+            <p>Guo, L., & Lu, Q. (2017). Potentials of piezoelectric and thermoelectric technologies for harvesting
+              energy from pavements. <em>Renewable and Sustainable Energy Reviews</em>, 72, 761–773.</p>
+          </div>
+        </div>
+        <div class="ref-item">
+          <div class="ref-header">
+            <h4>Wang, C., et al. (2019)</h4><span class="ref-toggle">+</span>
+          </div>
+          <div class="ref-body">
+            <p>Wang, C., Zhao, J., Li, Q., & Li, Y. (2019). Optimization design and experimental investigation of
+              piezoelectric energy harvesting from roadway. <em>Applied Energy</em>, 247, 547–557.</p>
+          </div>
+        </div>
+        <div class="ref-item">
+          <div class="ref-header">
+            <h4>Transportation Research Board (2020)</h4><span class="ref-toggle">+</span>
+          </div>
+          <div class="ref-body">
+            <p>Transportation Research Board. (2020). <em>Piezoelectric energy harvesting for transportation
+                infrastructure</em>. National Academies Press.</p>
+          </div>
+        </div>
+        <div class="ref-item">
+          <div class="ref-header">
+            <h4>Cao, Y., et al. (2021)</h4><span class="ref-toggle">+</span>
+          </div>
+          <div class="ref-body">
+            <p>Cao, Y., Sha, A., Liu, Z., Li, J., & Jiang, W. (2021). Energy output of piezoelectric transducers and
+              pavements under simulated traffic load. <em>Journal of Cleaner Production</em>, 279, 123508.</p>
+          </div>
+        </div>
+        <div class="ref-item">
+          <div class="ref-header">
+            <h4>International Energy Agency (2023)</h4><span class="ref-toggle">+</span>
+          </div>
+          <div class="ref-body">
+            <p>International Energy Agency. (2023). <em>World Energy Outlook 2023</em>. IEA Publications.</p>
+          </div>
+        </div>
+        <div class="ref-item">
+          <div class="ref-header">
+            <h4>Saudi Vision 2030</h4><span class="ref-toggle">+</span>
+          </div>
+          <div class="ref-body">
+            <p>Saudi Vision 2030. National Renewable Energy Program (NREP). Kingdom of Saudi Arabia.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-logo">⚡ ENERGYROADS</div>
+      <p>Science Fair Project | Renewable Innovation for Saudi Arabia</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
